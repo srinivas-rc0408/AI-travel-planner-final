@@ -1,3 +1,33 @@
+# AI Travel Planner
+
+A **college team mini project**. It generates day-by-day trip plans from a
+destination, budget and travel style using Google Gemini.
+
+## Credit
+
+This extends the open-source
+[Full-Stack-AI-Trip-Planner by oykuky](https://github.com/oykuky/Full-Stack-AI-Trip-Planner).
+The original project is the base; it is not our work. Please credit it if you
+reuse this.
+
+## What the college version added
+
+- A live interactive map of the itinerary (Leaflet)
+- Weather for the trip dates
+- A mood board for the destination
+- Budget pages
+
+## Clone
+
+```bash
+git clone https://github.com/srinivas-rc0408/AI-travel-planner-final.git
+```
+
+## Stack
+
+React, Vite, Google Gemini, Firebase, Leaflet.
+
+---
 # AI Trip Planner 🌍✈️🌴
 
 A modern, full-stack web application that leverages Artificial Intelligence to instantly generate highly personalized travel itineraries. Built with a responsive, dynamic UI, this application allows users to input their travel preferences—such as destination, duration, budget, and travel companions—and outputs a complete, day-by-day travel plan.
@@ -21,7 +51,7 @@ A modern, full-stack web application that leverages Artificial Intelligence to i
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Satyaprakash1235/Ai-trip-Plannner.git
+   git clone https://github.com/srinivas-rc0408/AI-travel-planner-final.git
    cd Ai-trip-Plannner
    ```
 
